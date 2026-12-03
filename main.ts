@@ -3,9 +3,9 @@
 //
 // The whole entry is one warning label, the kind that should come
 // printed on the box of a human being: it contains caffeine, spite
-// and forty open browser tabs, it says "I'm fine" when it isn't, and
-// its memory for what you said in 2019 is far better than its memory
-// for its own promises. This program does one
+// and 47 open tabs, it insists "I'm fine" when it isn't, it remembers
+// what you said in 2019 verbatim — and it cannot be returned. This
+// program does one
 // small job: it writes that label, exactly once and with no
 // decoration, to entry.txt in the output directory, then reads the
 // file back and complains on stderr if the text ever drifts outside
@@ -22,7 +22,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "WARNING: Contains caffeine, spite, and forty open browser tabs; says 'I'm fine' when it isn't, and remembers what you said in 2019. No refunds.";
+  "WARNING: Contains caffeine, spite and 47 open tabs; insists 'I'm fine' when it isn't, remembers what you said in 2019 verbatim, and cannot be returned.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.txt");
